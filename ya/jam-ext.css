@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #8fffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  background: #ecfff5;
+  padding: 40px 60px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(190, 167, 255, 0.6);
+}
+
+.date {
+  color: #3a3a3a;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* JAM KOTAK */
+.clock {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.time-box {
+  background: #a6acfd;
+  color: #000000;
+  font-size: 48px;
+  font-weight: bold;
+  padding: 15px 18px;
+  border-radius: 10px;
+  box-shadow: 
+    0 0 10px #3ecefa,
+    inset 0 0 10px rgba(255,255,255,0.5);
+}
+
+.separator {
+  font-size: 48px;
+  color: #27cdff;
+  display: flex;
+  align-items: center;
+}
